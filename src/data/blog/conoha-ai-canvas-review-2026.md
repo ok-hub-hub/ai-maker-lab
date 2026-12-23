@@ -1,6 +1,7 @@
 ---
 author: AI Maker Lab
 pubDatetime: 2026-07-01T10:00:00+09:00
+modDatetime: 2026-12-23T12:00:00+09:00
 title: "ConoHa AI Canvas レビュー：GPUなし・Macでも今すぐStable Diffusion / ComfyUIを使う方法【2026】"
 slug: conoha-ai-canvas-review-2026
 featured: false
@@ -25,7 +26,9 @@ affiliateCta:
 
 AI画像生成に手を出そうとした多くの人が最初にぶつかる壁です。本記事では、この問題を**ブラウザだけで解決できる国内クラウドサービス「ConoHa AI Canvas」**について、実際の料金・できること・正直な弱点まで解説します。
 
-<p class="mb-6 text-xs leading-6 text-stone-500 dark:text-stone-400">広告を含みます：ConoHa AI Canvas。評価・手順は広告と無関係に実体験で書いています。</p>
+<p class="mb-6 text-xs leading-6 text-stone-500 dark:text-stone-400">広告を含みます：ConoHa AI Canvas。評価は広告の有無と関係なく、公式情報と編集部の確認をもとに書いています。</p>
+
+> **お知らせ（2026年12月23日確認）**：ConoHa は 2026年11月14日から、WING・VPS・AI Canvas などすべてのサービスで新規申し込みの受付を止めています。再開日は未定です。12月には不正アクセスによるサービス停止もありました。申し込む前に[公式のお知らせ](https://www.conoha.jp/news/)を確認してください。
 
 ## 目次
 

@@ -856,8 +856,7 @@ export const TOOLS: ToolMeta[] = [
     scale: 2,
     affiliateTier: "A",
     officialUrl: "https://transcope.io/",
-    affiliateUrl:
-      "https://af.moshimo.com/af/c/click?a_id=5628821&p_id=5285&pc_id=14372&pl_id=69107",
+    // 2026-12-23: 広告の提携が 2026-10-01 に終了したため計測リンクを外し、公式サイトへ直接送る
     description:
       "シェアモル社運営、SEOに特化した日本語AIライティングツール。キーワード分析・競合上位の見出し抽出・記事生成・検索順位チェックまでを1ツールで一気通貫し、オウンドメディア運営者を主なターゲットにする。",
     strengths: [
@@ -1079,8 +1078,7 @@ export const TOOLS: ToolMeta[] = [
     scale: 2,
     affiliateTier: "A",
     officialUrl: "https://www.teracam.jp/",
-    affiliateUrl:
-      "https://af.moshimo.com/af/c/click?a_id=5574889&p_id=7460&pc_id=21544&pl_id=93638",
+    // 2026-12-23: 広告が 2026-08-14 から一時停止中のため計測リンクを外し、公式サイトへ直接送る（再開の連絡が来たら戻す）
     serviceType: "school",
     payoutJpy: 1000,
     description:

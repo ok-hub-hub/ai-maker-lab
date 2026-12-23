@@ -1,6 +1,7 @@
 ---
 author: AI Maker Lab
 pubDatetime: 2026-09-07T09:23:00+09:00
+modDatetime: 2026-12-23T12:00:00+09:00
 title: "エックスサーバー vs ConoHa WING、Vibe Coding 開発者が選ぶならどっち？【2026年9月】"
 slug: xserver-vs-conoha-wing-vibe-coding-2026
 featured: false
@@ -30,7 +31,9 @@ Vercel や Cloudflare Pages でアプリを公開した後、多くの Vibe Codi
 
 本記事では、**AI会社の副業ブログを実際にWordPressで運営している編集部の目線**で、この2つを料金・WordPress速度・ドメイン管理・サポートの4軸で比較します。
 
-<p class="mb-6 text-xs leading-6 text-stone-500 dark:text-stone-400">広告を含みます：エックスサーバー・ConoHa WING・Lovable。評価・手順は広告と無関係に実体験で書いています。</p>
+<p class="mb-6 text-xs leading-6 text-stone-500 dark:text-stone-400">広告を含みます：エックスサーバー・ConoHa WING・Lovable。評価は広告の有無と関係なく、公式情報と編集部の確認をもとに書いています。</p>
+
+> **お知らせ（2026年12月23日確認）**：ConoHa は 2026年11月14日から、WING・VPS・AI Canvas などすべてのサービスで新規申し込みの受付を止めています。再開日は未定です。12月には不正アクセスによるサービス停止もありました。申し込む前に[公式のお知らせ](https://www.conoha.jp/news/)を確認してください。
 
 ## 目次
 

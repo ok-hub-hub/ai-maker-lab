@@ -64,7 +64,7 @@ function pick(slug: string) {
 }
 const pick1 = pick("claude-code-ai-company-1month-2026");
 const pick2 = pick("affiliate-2weeks-zero-to-video-pivot-2026");
-const pick3 = pick("transcope-review-2026");
+const pick3 = pick("it-agent-type-meiko-techgo-2026");
 
 // 新着記事（pubDatetime降順・自動）。トップページからの内部リンクを常時供給し、
 // 「公開した記事が孤立する」構造を根治する（2026-07-30 ファネル監査の恒久対策）
@@ -149,19 +149,19 @@ const latestPosts = [...posts]
           <RankItem
             rank={3}
             href={pick3.href}
-            category="AIライティング / 評判"
+            category="IT転職 / 比較"
             title={pick3.title}
-            summary="SEO特化AIライティングツール「Transcope」を実運用3ヶ月で検証。Basic ¥11,000/月の料金が元を取れる人・取れない人の損益分岐を実体験で報告します。"
+            summary="IT転職エージェント3社を、実務経験の有無・希望する地域・上流志向の3つの軸で整理。どこから相談すればいいかを公式情報で比べています。"
             dateLabel={pick3.dateLabel}
             minutes={pick3.minutes}
           >
             <ThumbSheet
-              title="Transcope 料金"
-              asOf={pick3.dateLabel + "更新"}
+              title="最初に相談する先"
+              asOf={pick3.dateLabel + "確認"}
               rows={[
-                { label: "Free", value: "¥0（1週間）" },
-                { label: "Basic", value: "¥11,000/月" },
-                { label: "Pro", value: "¥38,500/月" },
+                { label: "IT・Web全般", value: "type転職" },
+                { label: "経験者・東京大阪", value: "明光" },
+                { label: "上流志向", value: "TechGo" },
               ]}
             />
           </RankItem>

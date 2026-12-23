@@ -1,6 +1,7 @@
 ---
 author: AI Maker Lab
 pubDatetime: 2026-08-24T09:25:00+09:00
+modDatetime: 2026-12-23T12:00:00+09:00
 title: "Vibe Coding で作ったサイト・LPをどこに公開する？エックスサーバー vs ConoHa WING 個人開発者向け比較【2026年版】"
 slug: vibe-coding-hosting-xserver-conoha-2026
 featured: false
@@ -33,7 +34,9 @@ affiliateCta:
 
 本記事では、**3つのメディアを AI でフル運用している立場**から、「Vibe Coder がいつ共有ホスティングを選ぶべきか」と「2大サービスの使い分け」を整理します。
 
-<p class="mb-6 text-xs leading-6 text-stone-500 dark:text-stone-400">広告を含みます：エックスサーバー・ConoHa WING。評価・手順は広告と無関係に実体験で書いています。</p>
+<p class="mb-6 text-xs leading-6 text-stone-500 dark:text-stone-400">広告を含みます：エックスサーバー・ConoHa WING。評価は広告の有無と関係なく、公式情報と編集部の確認をもとに書いています。</p>
+
+> **お知らせ（2026年12月23日確認）**：ConoHa は 2026年11月14日から、WING・VPS・AI Canvas などすべてのサービスで新規申し込みの受付を止めています。再開日は未定です。12月には不正アクセスによるサービス停止もありました。申し込む前に[公式のお知らせ](https://www.conoha.jp/news/)を確認してください。
 
 ## 目次
 

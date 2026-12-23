@@ -1,7 +1,7 @@
 ---
 author: AI Maker Lab
 pubDatetime: 2026-06-10T10:30:00+09:00
-modDatetime: 2026-11-06T10:00:00+09:00
+modDatetime: 2026-12-23T12:00:00+09:00
 title: "エックスサーバー vs ConoHa WING 比較・乗り換えガイド【2026年11月】｜料金・速度・移行SEO影響まで3メディア運営者が正直比較"
 slug: xserver-vs-conoha-wing-2026
 featured: true
@@ -28,7 +28,9 @@ affiliateCta:
 
 この2つは日本のレンタルサーバーの2強で、検索しても「どっちも良い」で終わる記事が多く、余計に迷います。本記事では、3つのメディアを実際に運営している AI Maker Lab が、**「ブログで稼ぎたい人」という一点に絞って**両者を比較します。
 
-<p class="mb-6 text-xs leading-6 text-stone-500 dark:text-stone-400">広告を含みます：エックスサーバー・Xserverビジネス・ConoHa WING・Catchy・ラボル。評価・手順は広告と無関係に実体験で書いています。</p>
+<p class="mb-6 text-xs leading-6 text-stone-500 dark:text-stone-400">広告を含みます：エックスサーバー・Xserverビジネス・ConoHa WING・Catchy・ラボル。評価は広告の有無と関係なく、公式情報と編集部の確認をもとに書いています。</p>
+
+> **お知らせ（2026年12月23日確認）**：ConoHa は 2026年11月14日から、WING・VPS・AI Canvas などすべてのサービスで新規申し込みの受付を止めています。再開日は未定です。12月には不正アクセスによるサービス停止もありました。申し込む前に[公式のお知らせ](https://www.conoha.jp/news/)を確認してください。
 
 > **執筆スタンスの開示**：当サイト自体は静的サイトのため Cloudflare Pages で運用しています（[ホスティング比較記事](/posts/hosting-for-individual-developers-2026/) 参照）。本記事は「WordPress でブログを始める人」向けに、両社の**公式情報（ConoHa WING: 2026-11-06 取得・エックスサーバー: 2026-11-05 取得）と検証可能な事実**に基づいて比較するものです。
 

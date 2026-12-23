@@ -31,7 +31,7 @@ affiliateCta:
 
 SEO特化のAIライティングツールとして名前が挙がる **Transcope（トランスコープ）**。最大の悩みは「料金」です。本記事では、**実際にAIで複数メディアの記事を量産してきた運用目線**で、Transcope の強み・正直な弱点・料金・「元が取れる人/取れない人」を、忖度なしでまとめます。
 
-<p class="mb-6 text-xs leading-6 text-stone-500 dark:text-stone-400">広告を含みます：Transcope・Catchy。2026年9月6日の生成試験は本文に条件と結果を記載しています。</p>
+<p class="mb-6 text-xs leading-6 text-stone-500 dark:text-stone-400">広告を含みます：Catchy。Transcopeの広告は2026年10月1日に終了し、現在のリンクは公式サイトへ直接つながります。2026年9月6日の生成試験は本文に条件と結果を記載しています。</p>
 
 ## 目次
 
