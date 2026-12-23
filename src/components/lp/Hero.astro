@@ -55,7 +55,7 @@ const { postCount, ledger, ledgerNoteUrl } = Astro.props;
           rel="noopener"
           class="inline-flex items-center gap-2 border-b border-foreground pb-1 text-sm font-medium text-foreground transition hover:border-accent hover:text-accent"
         >
-          帳簿を見る（note・毎週金曜更新）→
+          帳簿を見る（note）→
         </a>
       </div>
 
@@ -90,14 +90,14 @@ const { postCount, ledger, ledgerNoteUrl } = Astro.props;
         </div>
       </dl>
       <p class="mt-2 font-mono text-[10px] tracking-wider text-foreground-muted">
-        {ledger.asOf}・帳簿と週報は毎週金曜にnoteで公開
+        {ledger.asOf}・帳簿と週報はnoteで公開
       </p>
     </div>
 
     <!-- 右：実物素材（デプロイログ風ターミナル＋帳簿カード） -->
     <div class="flex flex-col justify-center gap-4">
       <ThumbTerm
-        title="aimaker-lab — 自動運営ジョブ（実運用中）"
+        title="aimaker-lab — 自動運営ジョブ（2026年8月の構成）"
         lines={[
           { cmd: "launchctl list | grep aimakerlab" },
           { out: "research   月・木 08:00", ok: true },
